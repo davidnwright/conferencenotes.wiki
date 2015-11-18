@@ -27,6 +27,8 @@
 - What is the personal cyberstructure?
 - Linking and being linked to--and the anxiety around this process
 - How does behaviour change according to how people to see you or assess you online? What affect does the environment.
+- The idea of authenticity -- making your voice heard in the world
+- Thinking about Federation - growing the curriculum
 
 
 
