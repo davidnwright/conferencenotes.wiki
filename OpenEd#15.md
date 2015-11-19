@@ -94,8 +94,29 @@ This seems to be where a lot of people are getting their assumptions about #open
 - OPENStax
 - Main criteria
 	- How may students? How expensive? 
-- 
 
+----
+
+**The Economics of Open**
+
+- lumen
+- sustainability, funding, models, hard questions
+- create course for adopting faculty members with full SR privileges
+	- support for BB and Canvas
+- American perspective
+- Extra fee on the course -- this pays for the hosting process of Lumen
+- Wikipedia definition of Economics of Public Good (non-excludable and non-rivalrous vs. Free Riders, or the opposite)
+- why would private companies invest in something that others are not forced to pay for...
+- A good corporate citizen:
+	- Give back to the community at a level commensurate with the benefit it receives
+	- Provide some unique value add
+	- Create transparency in what it uses, contributes and monetizes
+- Keep dialogue between public and private 
+- Companies:
+	- Aggregate funding (revenue) from across a broad number of organizations receiving tangible benefit
+	- invest with complete flexibility
+	- Bring investment from different sources
+- 
 
 
 
