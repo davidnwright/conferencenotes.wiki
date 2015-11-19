@@ -54,6 +54,25 @@ This seems to be where a lot of people are getting their assumptions about #open
 
 [This link here](http://www.onlinelearningsurvey.com/oer.html)
 
+----
+
+**Faculty Attitudes towards OER and open textbooks in British Columbia and beyond**
+
+- Focus on open textbooks
+- Faculty -- changing the relationship that faculty have with the learning resources in the classroom - attitudinal change
+- Why choose to adopt / challenges / futures?
+- What they know so far:
+	- Came out too fast to grasp, but mostly based on surveys of instructors and students using OER... no definition of what OER is... using it as a noun. But could mean many things... 78 respondents from 18 institutions -- mostly from research intensive universities... over 50% from universities... 
+	- people who have not adopted OER think it sucks
+	- No definition of OER... like does it include flipping the classroom? What is open that doesn't involve a textbook? 
+- Some interesting pics:
+	- [photo](https://twitter.com/davidnwright/status/667410275876782081)
+	- [photo](https://twitter.com/davidnwright/status/667410122382028800)
+	- [photo](https://twitter.com/davidnwright/status/667410199095808000)
+
+- This talk trucks in OER, but it is really about open textbooks only.
+
+
 
 
 
