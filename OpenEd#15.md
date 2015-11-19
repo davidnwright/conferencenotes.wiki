@@ -30,6 +30,30 @@
 - The idea of authenticity -- making your voice heard in the world
 - Thinking about Federation - growing the curriculum
 
+----
+
+**ROER4D Session**
+
+- I know nothing about this... about researching OER in the open - focus on the Global North
+- [Slides](http://www.slideshare.net/ROER4D)
+- IDRC funding - many countries
+- focusing on the adoption and so on of OER 
+	- adopted well in some countries, some countries completely unknown
+	- define what we mean by open research ... struggle for definitions
+- How did we go about the research
+- Process of conducting and sharing research
+- Everything in the open - proposals, data, everything for others to access
+- 4 Key Dimensions:
+	- ideological openness - belief that openness in research can add value
+
+<center><iframe src="http://www.slideshare.net/ROER4D/slideshelf" width="615px" height="470px" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:none;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></center>
+
+----
+
+This seems to be where a lot of people are getting their assumptions about #opened.
+
+[This link here](http://www.onlinelearningsurvey.com/oer.html)
+
 
 
 
