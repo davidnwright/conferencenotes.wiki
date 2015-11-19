@@ -32,6 +32,10 @@
 
 ----
 
+**DAY 2 - NOV. 19, 2015**
+
+----
+
 **ROER4D Session**
 
 - I know nothing about this... about researching OER in the open - focus on the Global North
@@ -75,6 +79,23 @@ This seems to be where a lot of people are getting their assumptions about #open
 
 - What is OER in the figuring here--it needs to be much clearer in order to make this coherent. 
 	- They have broad-based data on this other stuff, which is great.
+
+----
+
+**RIP Print -- well not so fast**
+
+- This group is representing College retail outlets. 
+- Not many students wanting a digital textbook - most revert to print
+	- "depends on the course" - I wonder what the dependencies are? Why do they answer thus?
+- As they gain experience with, they will adopt....
+- Interactivity seems to be a selling point - is this really true? 
+- You need a print option
+- More references to OER as a textbook only...
+- OPENStax
+- Main criteria
+	- How may students? How expensive? 
+- 
+
 
 
 
