@@ -129,7 +129,7 @@ This seems to be where a lot of people are getting their assumptions about #open
 
 **Making Online Education Accessible to the Six Billion People without laptops or broadband**  
 
-This session was very late in starting... was hopeful but it never really found it's legs.
+This session was very late in starting... 
 
 - Online education isn't accessible
 - Is mobile the solution?
