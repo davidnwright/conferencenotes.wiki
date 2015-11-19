@@ -116,7 +116,19 @@ This seems to be where a lot of people are getting their assumptions about #open
 	- Aggregate funding (revenue) from across a broad number of organizations receiving tangible benefit
 	- invest with complete flexibility
 	- Bring investment from different sources
-- 
+- Funding going forward:
+	- Lumen is the poster child for replacing grant funding with sustainable revenue...
+	- Community funding... support for the work... 
+- Amazon hosting model for Lumen's MyOpenMath's future... couldn't do that here.
+- Lots of fundamental questions about societal role in this process -- grant funding goes down... 
+- Lots of questions about our educational inefficiencies that cause funding shortfalls to occur. 
+- Philanthropic dollars used like venture capital 
+	- This assumes that venture capital isn't inefficient or that it is a just funding model. No evidence that it is...
+
+----
+
+**Making Online Education Accessible to the Six Billion People without laptops or broadband**
+
 
 
 
