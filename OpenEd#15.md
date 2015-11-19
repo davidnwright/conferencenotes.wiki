@@ -127,7 +127,45 @@ This seems to be where a lot of people are getting their assumptions about #open
 
 ----
 
-**Making Online Education Accessible to the Six Billion People without laptops or broadband**
+**Making Online Education Accessible to the Six Billion People without laptops or broadband**  
+
+This session was very late in starting... was hopeful but it never really found it's legs.
+
+- Online education isn't accessible
+- Is mobile the solution?
+- Online is typically
+	- Broadband (wifi at home)
+	- Laptop or desktop
+- Broadband penetration is 11% globally
+- By 2020 over 80% internet users will be accessing the internet through mobile devices and mobile broadband.
+
+- move to mobile is good
+- Data huge barrier for MOOCs
+- Much but not all web content will work on mobile
+
+- online work offline - 
+- .Isn file - .zip file that containt he media. 
+- narrated presentations rather than videos - 24 seconds per frame not 24 frames per second
+- vector video / vectorized video / vector files .svg files
+- give them scratch exercises... make them do stuff rather than watch something
+-  interactive is a better experience for students
+
+- html apps - static apps
+- openblocks import
+- free to use public library of blocks / grains
+- dot learn - a file format for online education
+- teach[x] something that integrates everything together...
+
+Most inspiring talk yet... Samrat Bhattacharyya (MIT)
+
+----
+
+
+
+
+
+
+
 
 
 
