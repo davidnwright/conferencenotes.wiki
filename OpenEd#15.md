@@ -71,6 +71,12 @@ This seems to be where a lot of people are getting their assumptions about #open
 	- [photo](https://twitter.com/davidnwright/status/667410199095808000)
 
 - This talk trucks in OER, but it is really about open textbooks only.
+- White paper around institutional support and adoption, coming soon. 
+
+- What is OER in the figuring here--it needs to be much clearer in order to make this coherent. 
+	- They have broad-based data on this other stuff, which is great.
+
+
 
 
 
