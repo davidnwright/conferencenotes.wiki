@@ -160,6 +160,24 @@ Most inspiring talk yet... Samrat Bhattacharyya (MIT)
 
 ----
 
+**For Who, For what? Not-yetness and challenging the "stuff" of open education**
+
+- "Not-yetness" as a way of defining and predicting
+- Open Access manifesto
+- Oliver on Openess (2015)  - "technologically mediated openness..."
+- Knox 2013 - The effectiveness of OER is frequently articulated in terms of the ability.."
+- Olakulehehin and Singh 2013
+- "all forms of openness entail forms of closed-ness" (Edwards 2015 p. 255)- neat the way closed-ness is opened by the hyphen
+- diversity... that's a missing piece in all this. 
+- push back on assumptions of dichotomies (open vs. closed)
+- not yet-ness
+	- no yet fully understood
+	- not yet fully researched in a meaningful way
+	- Veletsianos, 2012
+- issues in open education as issues in digital education (as above)
+- Bayne 2014
+- Borders... Gloria Anzaldua - Borderlands
+- 
 
 
 
