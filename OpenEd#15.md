@@ -177,7 +177,18 @@ Most inspiring talk yet... Samrat Bhattacharyya (MIT)
 - issues in open education as issues in digital education (as above)
 - Bayne 2014
 - Borders... Gloria Anzaldua - Borderlands
-- 
+
+- Good questions to be asked in here about the definitions of open.
+
+----
+
+**Creating a Culture of Innovation**
+
+- Wondering seriously how lumen has used this conference as a platform for sales
+- This was useless, except as a pitch for Lumen and a need for system oversight
+
+----
+
 
 
 
