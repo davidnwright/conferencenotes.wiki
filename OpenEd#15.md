@@ -162,6 +162,8 @@ Most inspiring talk yet... Samrat Bhattacharyya (MIT)
 
 **For Who, For what? Not-yetness and challenging the "stuff" of open education**
 
+[slides](http://www.slideshare.net/amcollier/for-whom-for-what-notyetness-and-challenging-the-stuff-of-open-education)
+
 - "Not-yetness" as a way of defining and predicting
 - Open Access manifesto
 - Oliver on Openess (2015)  - "technologically mediated openness..."
