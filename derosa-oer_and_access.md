@@ -19,16 +19,17 @@
 - What type of learning are we improving? 
 - Accessible / Learner-Driven / Community / Public /
 
+**Learner-Driven: How People Learn**
 
 - **What is the obligation of the student? When must they commit or have a stake in their own learning? Particularly when we consider service-learning courses... very different than what a program would require.**
 	- What is the learning outcome for the development of learner-centred approaches, if they get it wrong? We assume that they will get it right, but what about those instances when they get the policy wrong?
 	- Grading themselves and what are the learning outcomes when they ignore the facts?
 	- **NFI -- not fucking interested... students are often NFI about these things? Hard not to get demoralized.**
 	- You are requiring a certain level of engagement with learner-driven content that does not bear out in my experience--particularly because of the service-level courses that most Adjuncts and non-tenured (the most vulnerable) tend to teach. 
-	- 
-- 
+ 
+ 
 
-- Technology red-lining... when tech augments social problems
+
 
 
 
